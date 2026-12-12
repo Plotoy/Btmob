@@ -6,7 +6,9 @@ https://t.me/Senzme
 Using Bot:- https://t.me/SenzmeBot
 
 
-Available Version:- 4.6.1 and 
+Available Version:- 
+4.6.4 and
+4.6.1  
 4.6
 4.5.7
 4.5.5
